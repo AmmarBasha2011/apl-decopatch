@@ -1,0 +1,20 @@
+{
+  "name": "decopatch",
+  "package": "decopatch",
+  "version": "1.0.0",
+  "title": "مكتبة decopatch — مكتبة decopatch للغة APL للغة APL",
+  "description": "مكتبة decopatch للغة APL. كلمات عربية للغة APL تلف حزمة decopatch.",
+  "entry": "decopatch_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "decopatch"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "decopatch"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-decopatch"
+}
