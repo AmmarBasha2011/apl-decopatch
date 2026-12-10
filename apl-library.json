@@ -3,7 +3,7 @@
  "package": "decopatch",
  "version": "1.0.0",
  "title": "مكتبة decopatch للغة APL",
- "description": "مكتبة decopatch للغة APL. كلمات عربية للغة APL تلف حزمة decopatch.",
+ "description": "إنشاء المزيّنات بسهولة بأسماء عربية: الحالات العامة والوسائط المسمّاة.",
  "entry": "decopatch_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
